@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversion using Java script</title>
+</head>
+<body>
+    <h2 style="color: brown;font-family: cursive;font-size: 40px;font-weight: bolder;text-decoration: underline;text-align: center;">Conversion using Java Script</h2>
+    <p style="color: darkred;font-family: cursive;font-size: 40px;font-weight: bolder;text-decoration: underline;text-align: center;">This is a simple conversion example using JavaScript.</p>
+    <p id="number_result"style="color: brown;font-family: cursive;font-size: 40px;font-weight: bolder;text-decoration: underline;text-align: center;"></p>
+    <p id="string_result"style="color: darkred;font-family: cursive;font-size: 40px;font-weight: bolder;text-decoration: underline;text-align: center;"></p>
+    <script>
+        var x = 123;          
+        var y =  10;
+        document.getElementById("number_result").innerHTML = "The result obtained is: " + (x + y);
+        document.getElementById("string_result").innerHTML = "The result obtained is: " + String(x) + String(y);
+    </script>
+</body>
+</html>
